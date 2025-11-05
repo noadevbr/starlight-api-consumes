@@ -1,0 +1,126 @@
+.container {
+  padding: 3rem 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: #e2e8f0;
+  font-family: 'JetBrains Mono', monospace;
+  background: linear-gradient(145deg, #0f1117, #171b23);
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 2.8rem;
+  text-align: center;
+  color: #e32121;
+  text-shadow: 0 0 12px #f02400;
+  margin-bottom: 2rem;
+  letter-spacing: 0.05em;
+}
+
+.inputSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.input {
+  background: #1e2430;
+  color: #e2e8f0;
+  border: 1px solid #2a3245;
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  width: 280px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.input:focus {
+  border-color: #e32121;
+  box-shadow: 0 0 8px rgba(138, 180, 255, 0.3);
+  outline: none;
+}
+
+.button {
+  background: #e32121;
+  color: #0b0e14;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.button:hover:not(:disabled) {
+  background: #a5c5ff;
+  box-shadow: 0 0 12px rgba(138, 180, 255, 0.5);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  text-align: center;
+  margin-top: 1.2rem;
+  color: #ff7b7b;
+  font-weight: 600;
+}
+
+.infoBox {
+  margin-top: 2rem;
+  background: #151921;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(138, 180, 255, 0.15);
+}
+
+.infoBox h2 {
+  color: #e32121;
+  margin-bottom: 0.8rem;
+}
+
+.infoBox h3 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #e32121;
+}
+
+.renderGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+
+.renderCard {
+  background: #0f131a;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  transition: all 0.25s ease;
+  border: 1px solid transparent;
+}
+
+.renderCard:hover {
+  transform: translateY(-3px);
+  border-color: #e32121;
+  box-shadow: 0 0 10px rgba(138, 180, 255, 0.25);
+}
+
+.renderCard strong {
+  color: #e32121;
+  display: block;
+  margin-bottom: 0.6rem;
+}
+
+.image {
+  border-radius: 10px;
+}
+
+.errorText {
+  color: #ff6b6b;
+  font-size: 0.9rem;
+}
